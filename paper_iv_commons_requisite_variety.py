@@ -72,6 +72,10 @@ Output panels
   5. Feedback loop integrity: signal lag and dimensionality per arch
   6. Slow variable tracking: how well each architecture detects and
      responds to the decadal carrying-capacity trend
+
+CORRECTION (December 2026): kept unchanged to reproduce the published figure. The lag (`t_obs`),
+the slow signal (`K_obs`) and the spatial distribution are computed but never affect extraction.
+The ranking follows from the share each rule permits. See paper_iv_corrected_comparison.py.
 """
 
 import numpy as np

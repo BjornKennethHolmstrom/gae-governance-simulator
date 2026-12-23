@@ -60,6 +60,9 @@ Corrections vs. original version
    clear diagonal separatrix: low L(0) and low T → trap; high L(0) or
    high T → recovery.  lambda_sup=1 keeps suppression/revelation out of
    the sweep so only L(0) and T drive the basin structure.
+
+December 2026: the paper's text has been corrected to state A=1.05. See
+paper_xiii_stability_check.py for when the trap exists, also at A=0.95.
 """
 
 import numpy as np
@@ -89,7 +92,7 @@ Q_lqr = np.eye(n)
 R_lqr = 0.1 * np.eye(n)
 P_lqr = solve_discrete_are(A_mat, B_mat, Q_lqr, R_lqr)
 K_nom = np.linalg.inv(R_lqr + B_mat.T @ P_lqr @ B_mat) @ B_mat.T @ P_lqr @ A_mat
-# For diagonal A,B, K ≈ 0.75 * I
+# K ≈ 0.963 * I for A = 1.05 (0.87 for A = 0.95)
 
 # Simulation length
 T_sim   = 300
